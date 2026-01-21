@@ -22,6 +22,9 @@ In the 2022–2023 game, **Slapshot**, the objective was to score points by remo
 
 ## 📂 File Structure
 
+### 🏆 World (International) Championships (Final Builds)
+Although we qualified to the international World Championships through winning an award at the National Championships, I was unable to find any files which I coded.
+
 ### 🏆 National Championships (Final Builds)
 The most advanced version of our code used at the National level.
 * `NatsCode4(Proper Flywheel).iqblocks` - Final competition code with refined flywheel physics.
